@@ -1,0 +1,3 @@
+# Welcome to the P1 wiki!
+Marty's more than educated. Guessing about the untapped 80%. Some say we only ever conciiusly use 5 to 13 % of our brains... Full disclosure if your sane you may be aware of more and denying it. Forever it seems there have been some truly, genuinely good,naturally philanthropist types of people. In fact lets go all the way back to a time when multiple proven humanoids inhabited the earth aling with us. Not crazy rascist rhetoric or bantor, just to be clear human just other species, most famous the neanderthol, at one time suspected of being less intilligent than regular man, but my opinion as well as many others
+ 
